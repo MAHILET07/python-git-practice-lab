@@ -7,6 +7,8 @@ def greet(name, greeting="Hello"):
 def add(a, b):
     return a + b
 
+def subtract(a, b):
+    return a - b
 
 def is_even(number):
     return number % 2 == 0
@@ -22,6 +24,7 @@ square = lambda x: x * x
 
 print(greet("Abebe"))
 print(greet("Sara", greeting="Selam"))
+print(subtract(10, 5))
 print("3 + 4 =", add(3, 4))
 print("Is 10 even?", is_even(10))
 print("5! =", factorial(5))
